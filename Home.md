@@ -1,6 +1,7 @@
-``name:Entry`` ``Request``
+``https://github.com/H3ssn22/H2AD20410.wiki.git``
+``name:Entry Request``
 
-``description``: ``Request for a ``single __new topic,  ``### concept,###``   __or term __entry.
+``description Request for a single ``__new topic, concept,``   __or`` term __entry.``
 title: "[Entry] Subject: Entry Name"
 ``labels:`` ["new entry"]
 assignees: "Name here"
